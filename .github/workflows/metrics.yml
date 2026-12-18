@@ -1,33 +1,30 @@
-name: Generate dynamic profile metrics
+name: Refresh profile cards
 
 on:
   schedule:
-    - cron: "17 2 * * 1"
+    - cron: "17 2 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/cards.mjs, .github/workflows/metrics.yml]
 
 permissions:
   contents: write
 
 concurrency:
   group: profile-metrics
-  cancel-in-progress: true
 
 jobs:
-  metrics:
+  cards:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - name: Generate custom live engineering dashboard
+      - run: node scripts/cards.mjs
         env:
-          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
-          GITHUB_USER: DhiranReddy
-        run: node scripts/generate-profile.mjs
-      - name: Publish updated dashboard
-        run: |
+          GITHUB_TOKEN: ${{ github.token }} # built in, never expires
+      - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add github-metrics.svg
-          git diff --cached --quiet || git commit -m "chore: refresh live profile dashboard"
-          git push
-
+          git add cards
+          git diff --cached --quiet || { git commit -m "chore: refresh profile cards" && git push; }
