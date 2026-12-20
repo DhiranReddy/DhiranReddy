@@ -9,7 +9,7 @@ I build AI products end to end, from retrieval and agents to the APIs under them
 <a href="https://github.com/DhiranReddy/atlas-engineering-case-study"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/atlas-dark.svg"><img src="./cards/atlas-light.svg" width="400" alt="Atlas: cited answers from your documents"></picture></a>
 <a href="https://github.com/DhiranReddy/vector-daily-engineering-case-study"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/vector-dark.svg"><img src="./cards/vector-light.svg" width="400" alt="Vector Daily: AI news without the repeats"></picture></a>
 
-**Try them:** [Signal](https://signal.dhiranreddy.cyou) · [Arc](https://ai-auto-scrum.vercel.app) · [Atlas](https://atlas.dhiranreddy.cyou) · [Vector Daily](https://vector-news.dhiranreddy.cyou)
+**Try them:** [Signal](https://signal.dhiranreddy.cyou) · [Arc](https://ai-auto-scrum.vercel.app) · [Atlas](https://atlas.dhiranreddy.cyou)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/months-dark.svg"><img src="./cards/months-light.svg" width="400" alt="GitHub contributions per month over the past 12 months"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/toolkit-dark.svg"><img src="./cards/toolkit-light.svg" width="400" alt="I work with Python, FastAPI, TypeScript, Node.js, PostgreSQL, MongoDB, Azure, Docker, MCP and RAG"></picture>

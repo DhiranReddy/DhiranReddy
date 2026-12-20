@@ -109,7 +109,7 @@ const tools = ["Python", "FastAPI", "TypeScript", "Node.js", "PostgreSQL", "Mong
 const projects = {
   signal: ["Signal", "ASL fingerspelling to live captions", "90.9% A-Z accuracy on unseen photos", 0],
   arc: ["Arc", "Sprints planned around real availability", "1,459 automated tests, 214 API routes", 8],
-  atlas: ["Atlas", "Cited answers from your documents", "Hybrid search across 5 file types", 4],
+  atlas: ["Atlas", "Cited answers from your documents", "Every answer names its source files", 4],
   vector: ["Vector Daily", "AI news without the repeats", "Telegram, Slack, Discord and email", 11],
 };
 const toolkit = c => {
