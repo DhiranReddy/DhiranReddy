@@ -14,4 +14,4 @@ I build AI products end to end, from retrieval and agents to the APIs under them
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/months-dark.svg"><img src="./cards/months-light.svg" width="400" alt="GitHub contributions per month over the past 12 months"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/toolkit-dark.svg"><img src="./cards/toolkit-light.svg" width="400" alt="I work with Python, FastAPI, TypeScript, Node.js, PostgreSQL, MongoDB, Azure, Docker, MCP and RAG"></picture>
 
-**Also:** 5 production SDLC agents at Unisys · [2 published papers](https://www.researchgate.net/profile/Dhiran-Reddy) · [Claude Certified Architect](https://dhiranreddy.cyou/assets/claude_cert.png)
+**Also:** 5 production SDLC agents at Unisys · [2 published papers](https://www.researchgate.net/profile/Dhiran-Reddy) · [Claude Certified Architect – Foundations](https://www.credly.com/badges/540ec477-5ef0-4d29-859e-d182803365c3) ([certificate](./assets/claude-certified-architect-foundations.pdf))
