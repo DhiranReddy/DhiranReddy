@@ -6,8 +6,8 @@ I build AI products end to end, from retrieval and agents to the APIs under them
 
 <a href="https://github.com/DhiranReddy/signal-sign-to-captions"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/signal-dark.svg"><img src="./cards/signal-light.svg" width="400" alt="Signal: ASL fingerspelling to live captions"></picture></a>
 <a href="https://github.com/DhiranReddy/arc-workspace"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/arc-dark.svg"><img src="./cards/arc-light.svg" width="400" alt="Arc: sprints planned around real availability"></picture></a>
-<a href="https://github.com/DhiranReddy/atlas-engineering-case-study"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/atlas-dark.svg"><img src="./cards/atlas-light.svg" width="400" alt="Atlas: cited answers from your documents"></picture></a>
-<a href="https://github.com/DhiranReddy/vector-daily-engineering-case-study"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/vector-dark.svg"><img src="./cards/vector-light.svg" width="400" alt="Vector Daily: AI news without the repeats"></picture></a>
+<a href="https://github.com/DhiranReddy/rag-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/atlas-dark.svg"><img src="./cards/atlas-light.svg" width="400" alt="Atlas: cited answers from your documents"></picture></a>
+<a href="https://github.com/DhiranReddy/AI-News-Aggregator"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/vector-dark.svg"><img src="./cards/vector-light.svg" width="400" alt="Vector Daily: AI news without the repeats"></picture></a>
 
 **Try them:** [Signal](https://signal.dhiranreddy.cyou) · [Arc](https://arc.dhiranreddy.cyou) · [Atlas](https://atlas.dhiranreddy.cyou)
 
