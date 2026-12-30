@@ -8,8 +8,9 @@ I build AI products end to end, from retrieval and agents to the APIs under them
 <a href="https://github.com/DhiranReddy/arc-workspace"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/arc-dark.svg"><img src="./cards/arc-light.svg" width="400" alt="Arc: sprints planned around real availability"></picture></a>
 <a href="https://github.com/DhiranReddy/project-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/atlas-dark.svg"><img src="./cards/atlas-light.svg" width="400" alt="Atlas: cited answers from your documents"></picture></a>
 <a href="https://github.com/DhiranReddy/AI-News-Aggregator"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/vector-dark.svg"><img src="./cards/vector-light.svg" width="400" alt="Vector Daily: AI news without the repeats"></picture></a>
+<a href="https://github.com/DhiranReddy/ai-travel-planner-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/wandrai-dark.svg"><img src="./cards/wandrai-light.svg" width="400" alt="WandrAI: group trips planned around everyone"></picture></a>
 
-**Try them:** [Signal](https://signal.dhiranreddy.cyou) · [Arc](https://arc.dhiranreddy.cyou) · [Atlas](https://atlas.dhiranreddy.cyou)
+**Try them:** [Signal](https://signal.dhiranreddy.cyou) · [Arc](https://arc.dhiranreddy.cyou) · [Atlas](https://atlas.dhiranreddy.cyou) · [WandrAI](https://wandrai.dhiranreddy.cyou)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/months-dark.svg"><img src="./cards/months-light.svg" width="400" alt="GitHub contributions per month over the past 12 months"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/toolkit-dark.svg"><img src="./cards/toolkit-light.svg" width="400" alt="I work with Python, FastAPI, TypeScript, Node.js, PostgreSQL, MongoDB, Azure, Docker, MCP and RAG"></picture>

@@ -111,6 +111,7 @@ const projects = {
   arc: ["Arc", "Sprints planned around real availability", "1,459 automated tests, 214 API routes", 8],
   atlas: ["Atlas", "Cited answers from your documents", "Every answer names its source files", 4],
   vector: ["Vector Daily", "AI news without the repeats", "Telegram, Slack, Discord and email", 11],
+  wandrai: ["WandrAI", "Group trips planned around everyone", "287 automated tests, 158 API endpoints", 6],
 };
 const toolkit = c => {
   let x = 24, y = 64;
