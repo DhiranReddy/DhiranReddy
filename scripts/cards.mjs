@@ -112,6 +112,7 @@ const projects = {
   atlas: ["Atlas", "Cited answers from your documents", "Every answer names its source files", 4],
   vector: ["Vector Daily", "AI news without the repeats", "Telegram, Slack, Discord and email", 11],
   wandrai: ["WandrAI", "Group trips planned around everyone", "287 automated tests, 158 API endpoints", 6],
+  standpoint: ["Standpoint", "See your seat's view before you book", "5,000 buyers at once, no seat sold twice", 2],
 };
 const toolkit = c => {
   let x = 24, y = 64;
